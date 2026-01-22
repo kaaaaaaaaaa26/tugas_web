@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iBright - Jadi Terang!</title>
+    
+    <!-- CDN Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- AOS CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS kalau ada -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="70" class="bg-light">
+
+    <!-- NAVBAR -->
+    <nav id="main-navbar" class="navbar navbar-expand-md navbar-dark bg-dark fixed-top py-2 shadow">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold fs-4">
+                <i class="bi-lightbulb-fill me-2 text-warning"></i>iBright
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#showcase" class="nav-link p-3 active">Home</a></li>
+                    <li class="nav-item"><a href="#product" class="nav-link p-3">Produk</a></li>
+                    <li class="nav-item"><a href="#explore" class="nav-link p-3">Keunggulan</a></li>
+                    <li class="nav-item"><a href="#team" class="nav-link p-3">Testimoni</a></li>
+                    <li class="nav-item"><a href="#blog" class="nav-link p-3">Tips & Review</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SHOWCASE / HERO -->
+    <section id="showcase" class="text-white text-center d-flex align-items-center" 
+             style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/showcase_bg.jpg'); 
+                    background-size: cover; background-position: center; min-height: 100vh; padding-top: 100px;">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Jadi <strong class="text-warning">Terang</strong>!</h1>
+            <p class="lead fs-4 mt-3">Bi-LED Projector iBright – Cahaya tajam, cut-off rapi, aman buat rider Medan malam hari!</p>
+            <a href="#product" class="btn btn-primary btn-lg mt-4 px-5">Lihat Koleksi ZE Series</a>
+        </div>
+    </section>
+
+    <!-- SHOWOFF 1 -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center" data-aos="fade-up">
+                <div class="col-md-6">
+                    <img src="img/image1.jpg" alt="Demo Cahaya iBright" class="img-fluid rounded shadow mb-4">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold">Cahaya Tajam Tanpa Silau</h2>
+                    <p class="lead">Blue lens premium + cut-off super rapi, bikin jalan malam lebih aman & stylish.</p>
+                    <p>Full aluminium, kipas pendingin, waterproof – cocok buat motor Medan yang sering hujan deras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOWOFF 2 -->
+    <section class="bg-light py-5">
+        <div class="container" data-aos="fade-up">
+            <div class="row align-items-center flex-md-row-reverse">
+                <div class="col-md-6">
+                    <img src="img/image2.jpg" alt="Instalasi Bi-LED" class="img-fluid rounded shadow mb-4">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold">Mudah Dipasang, Hasil Maksimal</h2>
+                    <p class="lead">Upgrade headlamp Vario, NMax, PCX, atau mobil kecil tanpa ribet.</p>
+                    <p>Garansi resmi, banyak review positif dari rider Indonesia termasuk Medan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT -->
+    <section id="product" class="py-5 bg-white">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col">
+                    <h1>Produk Unggulan iBright</h1>
+                    <hr class="w-25 mx-auto border-primary border-3">
+                    <p class="lead">ZE Series – Pilihan terbaik buat terang maksimal!</p>
+                </div>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-3" data-aos="zoom-in">
+                    <div class="card shadow h-100 border-0">
+                        <img src="1.jpg" class="card-img-top" alt="ZE70" onerror="this.src='img/image1.jpg';">
+                        <div class="card-body">
+                            <h4>ZE70 2.5 Inch</h4>
+                            <p>Blue Lens + Kipas, 60W. Rp400rb-an</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card shadow h-100 border-0">
+                        <img src="img/ze65.jpg" class="card-img-top" alt="ZE65" onerror="this.src='img/image2.jpg';">
+                        <div class="card-body">
+                            <h4>ZE65 All Weather</h4>
+                            <p>3 Warna RGB Devil Eye. Rp200rb-an</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card shadow h-100 border-0">
+                        <img src="img/ze11.jpg" class="card-img-top" alt="ZE11" onerror="this.src='img/image1.jpg';">
+                        <div class="card-body">
+                            <h4>ZE11 Flat Cut</h4>
+                            <p>Devil Eye, Super Fokus. Rp300rb-an</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card shadow h-100 border-0">
+                        <img src="img/ze-fog.jpg" class="card-img-top" alt="ZE Fog" onerror="this.src='img/image2.jpg';">
+                        <div class="card-body">
+                            <h4>ZE Fog Laser</h4>
+                            <p>Fog Lamp 3 Inch. Rp800rb-an</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPLORE / KEUNGGULAN -->
+    <section id="explore" class="bg-dark text-white py-5 text-center">
+        <div class="container" data-aos="fade-up">
+            <h1 class="display-4">Kenapa Pilih iBright?</h1>
+            <p class="lead mt-3">Terang maksimal • Cut-off aman (nggak silau) • Tahan lama • Banyak dipake rider Medan & seluruh Indonesia</p>
+            <a href="https://www.instagram.com/ibrightofficial" target="_blank" class="btn btn-outline-light btn-lg mt-4">Cek @ibrightofficial di IG</a>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section id="team" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5 text-center" data-aos="fade-up">
+                <div class="col">
+                    <h1>Testimoni Rider</h1>
+                    <hr class="w-25 mx-auto border-primary border-3">
+                    <p class="lead">Apa kata mereka setelah pasang iBright?</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="flip-left">
+                    <div class="card text-center shadow border-0">
+                        <img src="img/people1.jpg" class="rounded-circle w-50 mx-auto mt-4" alt="Rider">
+                        <div class="card-body">
+                            <h5>Ariq - Medan</h5>
+                            <p class="text-muted">"ZE70 bikin malam di Medan terang pol! Cut-off aman banget."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="flip-left" data-aos-delay="100">
+                    <div class="card text-center shadow border-0">
+                        <img src="img/people2.jpg" class="rounded-circle w-50 mx-auto mt-4" alt="Rider">
+                        <div class="card-body">
+                            <h5>Puput</h5>
+                            <p class="text-muted">"ZE65 all weather mantap pas hujan deras."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="flip-left" data-aos-delay="200">
+                    <div class="card text-center shadow border-0">
+                        <img src="img/people3.jpg" class="rounded-circle w-50 mx-auto mt-4" alt="Rider">
+                        <div class="card-body">
+                            <h5>Rosalinda</h5>
+                            <p class="text-muted">"Cahaya fokus, nggak silau lawan arah sama sekali."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="flip-left" data-aos-delay="300">
+                    <div class="card text-center shadow border-0">
+                        <img src="img/people4.jpg" class="rounded-circle w-50 mx-auto mt-4" alt="Rider">
+                        <div class="card-body">
+                            <h5>Wakma</h5>
+                            <p class="text-muted">"Pasang mudah, hasil premium & terang banget!"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" class="text-center py-5 bg-primary text-white">
+        <div class="container" data-aos="fade-up">
+            <h1>Dapatkan Update Promo!</h1>
+            <p class="lead mt-3">Subscribe untuk info stok ZE series & diskon khusus Medan.</p>
+            <form class="d-flex flex-column flex-md-row justify-content-center gap-3 w-75 mx-auto mt-4">
+                <input type="email" class="form-control form-control-lg" placeholder="Email kamu">
+                <button type="submit" class="btn btn-dark btn-lg px-5">Daftar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5 text-center" data-aos="fade-up">
+                <div class="col">
+                    <h1>Tips & Review</h1>
+                    <hr class="w-25 mx-auto border-primary border-3">
+                    <p class="lead">Update terbaru modifikasi lampu Bi-LED</p>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col" data-aos="fade-up">
+                    <div class="card shadow border-0 h-100">
+                        <img src="img/blog1.jpg" class="card-img-top" alt="Review">
+                        <div class="card-body">
+                            <h5 class="card-title">Review ZE70: Terang Seperti Laser</h5>
+                            <p class="card-text">Coba ZE70 di NMax, hasilnya bikin kagum malam hari...</p>
+                            <small class="text-muted">Update 1 minggu lalu</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card shadow border-0 h-100">
+                        <img src="img/blog2.jpg" class="card-img-top" alt="Tips">
+                        <div class="card-body">
+                            <h5 class="card-title">Tips Pasang Bi-LED di Motor</h5>
+                            <p class="card-text">Langkah mudah upgrade tanpa bongkar banyak...</p>
+                            <small class="text-muted">Update baru</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card shadow border-0 h-100">
+                        <img src="img/blog3.jpg" class="card-img-top" alt="Review">
+                        <div class="card-body">
+                            <h5 class="card-title">ZE65 All Weather Test Hujan Medan</h5>
+                            <p class="card-text">Tetap terang & anti air saat musim hujan...</p>
+                            <small class="text-muted">Update baru</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="main-footer" class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0 text-md-start">
+                    <h5>iBright Official</h5>
+                    <p>Jadi Terang di setiap perjalanan! Lampu Bi-LED premium untuk motor & mobil.</p>
+                    <small>&copy; iBright 2026</small>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0 text-md-start">
+                    <h5>Hubungi Kami</h5>
+                    <p><i class="bi-whatsapp me-2"></i> 0812-XXXX-XXXX (Medan)</p>
+                    <p><i class="bi-envelope me-2"></i> support@ibright.id</p>
+                    <p><i class="bi-instagram me-2"></i> @ibrightofficial</p>
+                </div>
+                <div class="col-md-4 text-md-start">
+                    <h5>Ikuti Kami</h5>
+                    <a href="https://www.instagram.com/ibrightofficial" target="_blank" class="text-white fs-4 me-3"><i class="bi-instagram"></i></a>
+                    <a href="#" class="text-white fs-4 me-3"><i class="bi-whatsapp"></i></a>
+                    <a href="https://shopee.co.id/search?keyword=ibright%20biled" target="_blank" class="text-white fs-4"><i class="bi-shop-window"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 800 });
+    </script>
+</body>
+</html>
